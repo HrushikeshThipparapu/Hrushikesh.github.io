@@ -73,8 +73,9 @@
             <div class="bar"></div>
         </div>
         <div class="controls">
-            <button onclick="togglePlay()">Play/Pause</button>
+            <button id="playBtn" onclick="togglePlay()">Play</button>
         </div>
+        <p style="margin-top: 16px;"><a href="index.html" style="color: #1DB954;">&larr; Back to Portfolio</a></p>
     </div>
 
     <script>
@@ -85,6 +86,7 @@
             bars.forEach(bar => {
                 bar.style.animationPlayState = playing ? "running" : "paused";
             });
+            document.getElementById("playBtn").textContent = playing ? "Pause" : "Play";
         }
     </script>
 </body>
